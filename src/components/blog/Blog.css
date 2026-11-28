@@ -360,6 +360,38 @@
   margin-top: 12px;
 }
 
+/* Tables with sentences in the cells (e.g. before/after comparisons) */
+.post-table--text th,
+.post-table--text td {
+  white-space: normal;
+  vertical-align: top;
+  min-width: 96px;
+}
+
+@media (max-width: 760px) {
+  .post-table--text th,
+  .post-table--text td {
+    min-width: 0;
+    padding: 8px 6px;
+    font-size: 0.9rem;
+  }
+}
+
+.post-table--text tbody tr:first-child {
+  background: none;
+  font-weight: inherit;
+}
+
+/* Quoted wording from an official issuance */
+.post-body blockquote {
+  margin: 12px 0 20px;
+  padding: 12px 18px;
+  border-left: 4px solid #ff6a00;
+  background: #fff6ef;
+  color: #333;
+  font-style: italic;
+}
+
 @media (max-width: 760px) {
   .blog-list {
     grid-template-columns: 1fr;

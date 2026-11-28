@@ -9,6 +9,47 @@
 
 export const POSTS = [
   {
+    slug: "boc-memo-124-2026-ias-prior-clearance-removed",
+    component: "IasClearanceMemo1242026",
+    title: "BOC Memo 124-2026: No More Automatic IAS Clearance for Vehicles, Steel, Rice and Machinery",
+    description:
+      "OCOM Memo 124-2026 ends automatic IAS prior clearance for vehicles, machinery, steel, bulk rice and resin. What changed, what didn't, and how to avoid an IAS referral.",
+    date: "2026-11-28",
+    tag: "Policy",
+    readMinutes: 7,
+    image: "/images/share-ias-memo-124-2026.png",
+    faq: [
+      {
+        q: "What is BOC OCOM Memorandum No. 124-2026?",
+        a: "It is a memorandum signed by Customs Commissioner Charlito Martin R. Mendoza on November 25, 2026 that removes automatic prior clearance from the Imports Assessment Service (IAS) as a condition for processing or release when that clearance was required solely because of the goods' commodity classification or tariff heading. IAS review now happens only on risk-based referrals.",
+      },
+      {
+        q: "Which imports no longer need automatic IAS clearance?",
+        a: "The commodities covered by OCOM Memorandum No. 70-2025: automobiles and other motor vehicles, heavy equipment and other machinery, brand-new and used buses, brand-new trucks and other covered commercial vehicles, importations covered by Executive Order No. 877-A (2010), ships, boats and other floating structures, iron and steel including bulk and break-bulk shipments, bulk rice, and resin. It also applies to commodities subject to similar internal directives.",
+      },
+      {
+        q: "Can Customs still send my shipment to the IAS?",
+        a: "Yes. Port officers may refer a shipment to the IAS when specific risk indicators or material discrepancies warrant a specialized review of valuation or classification. The referral must state the issue requiring verification and the grounds for the referral.",
+      },
+      {
+        q: "Do I still need import permits like BPS clearance for steel?",
+        a: "Yes. The memo states that permits, authorizations, clearances, assessments, inspections and other requirements imposed by law, executive issuance, customs regulation or a competent government agency remain in effect. Only the automatic IAS clearance step was removed.",
+      },
+      {
+        q: "Will e-VRIS reference values be used as my customs value?",
+        a: "No. The memo says reference values and historical import data shall be used solely for risk assessment and verification, and that customs value shall be determined using the methods prescribed under the CMTA and the WTO Agreement on Customs Valuation. A big gap from reference values can, however, trigger a risk-based referral.",
+      },
+      {
+        q: "When does Memo 124-2026 take effect?",
+        a: "It takes effect upon issuance and official dissemination to all concerned offices, subject to applicable publication or other effectivity requirements. It was signed on November 25, 2026.",
+      },
+      {
+        q: "How much faster will cargo release be?",
+        a: "Commissioner Mendoza said the reform could reduce cargo processing time by around three to five days for importers. Actual savings depend on the port and on whether the shipment is complete and correctly declared.",
+      },
+    ],
+  },
+  {
     slug: "passed-customs-broker-exam-2026-next-steps",
     component: "CubleNextSteps2026",
     title: "Passed the November 2026 Customs Broker Exam (CuBLE)? Your Next Steps, from a Cebu Customs Broker",
