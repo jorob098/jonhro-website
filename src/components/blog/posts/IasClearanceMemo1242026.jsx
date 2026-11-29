@@ -157,7 +157,7 @@ export default function IasClearanceMemo1242026() {
         with the Formal Entry Division and cite the memo.
       </p>
 
-      <h2>6. What it means for importers, and for Cebu</h2>
+            <h2>6. What it means for importers, and for Cebu</h2>
       <p>
         Commissioner Mendoza said the reform could cut cargo processing time by around three to
         five days. For bulky, high-value cargo such as vehicles, heavy equipment, steel and bulk
@@ -170,6 +170,26 @@ export default function IasClearanceMemo1242026() {
         of Cebu, the practical benefit is predictability: a well-documented shipment should now
         move from assessment to release without waiting in a separate queue because of its
         commodity alone.
+      </p>
+      <p>
+        Most of what I clear at the Port of Cebu is covered by this memo: steel and H-beams,
+        prefabricated structures, and heavy equipment such as excavators and tower cranes. In
+        my experience, waiting for IAS clearance on these shipments took about four working
+        days to a full week. That wait costs more than port storage. It adds demurrage and
+        detention charges, it delays delivery to the client, and on construction jobs it can
+        stop a project while the crew waits for the steel or the crane.
+      </p>
+      <p>
+        With automatic IAS clearance gone, I expect release times to improve by the three to
+        five days the Commissioner has projected, at least for clean, complete entries.
+      </p>
+      <p>
+        <strong>A tip from experience:</strong> the IAS reviews shipments at the BOC central
+        office in Manila, and referrals can still happen under the new memo. If you rely only
+        on communication passing through the Port of Cebu, updates on what the IAS needs can
+        arrive late. Work with a broker who has a representative or partner in Manila who can
+        follow up on the IAS requirements directly, so missing documents are submitted the
+        same day instead of days later.
       </p>
 
       <h2>7. Checklist: how to avoid a risk-based IAS referral</h2>
